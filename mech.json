@@ -1,0 +1,97 @@
+{
+    "branch": "Mechanical Engineering",
+    "regulation": "R24",
+    "semesters": {
+      "1": [
+        { "name": "Matrices and Calculus", "credits": 3.0 },
+        { "name": "Applied Chemistry", "credits": 3.0 },
+        { "name": "Basic Civil and Mechanical Engineering", "credits": 3.0 },
+        { "name": "Programming with C", "credits": 4.0 },
+        { "name": "Communicative English", "credits": 2.0 },
+        { "name": "Applied Chemistry Lab", "credits": 1.0 },
+        { "name": "Communicative English Lab", "credits": 1.0 },
+        { "name": "Programming with C Lab", "credits": 1.5 },
+        { "name": "Health and Wellness, Yoga and Sports", "credits": 0.5 }
+      ],
+  
+      "2": [
+        { "name": "Differential Equations and Vector Calculus", "credits": 3.0 },
+        { "name": "Engineering Physics", "credits": 3.0 },
+        { "name": "Basic Electrical and Electronics Engineering", "credits": 3.0 },
+        { "name": "Engineering Mechanics", "credits": 3.0 },
+        { "name": "Engineering Drawing", "credits": 3.0 },
+        { "name": "Engineering Physics Lab", "credits": 1.0 },
+        { "name": "Basic Electrical and Electronics Engineering Lab", "credits": 1.5 },
+        { "name": "Python Programming Lab", "credits": 1.5 },
+        { "name": "Engineering Workshop", "credits": 1.5 },
+        { "name": "NSS / NCC / Community Service", "credits": 0.5 }
+      ],
+  
+      "3": [
+        { "name": "Material Science and Metallurgy", "credits": 3.0 },
+        { "name": "Strength of Materials", "credits": 3.0 },
+        { "name": "Manufacturing Processes", "credits": 3.0 },
+        { "name": "Basic Thermodynamics", "credits": 3.0 },
+        { "name": "Kinematics of Machinery", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-1", "credits": 2.0 },
+        { "name": "Design Thinking and Innovation", "credits": 2.0 },
+        { "name": "Machine Drawing with GD & T", "credits": 1.5 },
+        { "name": "Modelling Lab", "credits": 1.0 }
+      ],
+  
+      "4": [
+        { "name": "Applications of PDE, Numerical Methods, Probability and Statistics", "credits": 3.0 },
+        { "name": "Universal Human Values-II Understanding Harmony", "credits": 2.0 },
+        { "name": "Manufacturing Technology", "credits": 3.0 },
+        { "name": "Applied Thermodynamics", "credits": 3.0 },
+        { "name": "Fluid Mechanics and Hydraulic Machines", "credits": 3.0 },
+        { "name": "Operations Management", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-2", "credits": 2.0 },
+        { "name": "Manufacturing Process Lab", "credits": 1.0 },
+        { "name": "Fluid Mechanics and Strength of Materials Lab", "credits": 1.5 }
+      ],
+  
+      "5": [
+        { "name": "Design of Machine Elements", "credits": 3.0 },
+        { "name": "Machine Dynamics and Vibrations", "credits": 3.0 },
+        { "name": "Professional Elective-I", "credits": 3.0 },
+        { "name": "Professional Elective-II", "credits": 3.0 },
+        { "name": "Open Elective-I", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-3", "credits": 2.0 },
+        { "name": "Summer Internship-1", "credits": 1.0 },
+        { "name": "Tinkering Lab", "credits": 1.0 },
+        { "name": "Thermal Engineering Lab", "credits": 1.0 },
+        { "name": "Advanced Modelling Lab", "credits": 1.0 }
+      ],
+  
+      "6": [
+        { "name": "Design of Transmission Elements", "credits": 3.0 },
+        { "name": "Operation Research", "credits": 3.0 },
+        { "name": "Heat Transfer", "credits": 3.0 },
+        { "name": "Professional Elective-III", "credits": 3.0 },
+        { "name": "Professional Elective-IV", "credits": 3.0 },
+        { "name": "Open Elective-II", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-4", "credits": 2.0 },
+        { "name": "Heat Transfer Lab", "credits": 1.0 },
+        { "name": "Analysis Lab", "credits": 1.0 }
+      ],
+  
+      "7": [
+        { "name": "Introduction to Industrial Management", "credits": 3.0 },
+        { "name": "Metrology and Measurements", "credits": 3.0 },
+        { "name": "Professional Elective-V", "credits": 3.0 },
+        { "name": "Professional Elective-VI (MOOCs)", "credits": 2.0 },
+        { "name": "Open Elective-III (MOOCs)", "credits": 2.0 },
+        { "name": "Automation and CAM", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-5", "credits": 2.0 },
+        { "name": "Summer Internship-2", "credits": 2.0 },
+        { "name": "Design and Metrology Lab", "credits": 1.0 },
+        { "name": "CAM Lab", "credits": 1.0 }
+      ],
+  
+      "8": [
+        { "name": "Internship and Project", "credits": 12.0 }
+      ]
+    }
+  }
+  

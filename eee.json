@@ -1,0 +1,98 @@
+{
+    "branch": "Electrical and Electronic Engineering",
+    "regulation": "R24",
+    "semesters": {
+      "1": [
+        { "name": "Linear Algebra and Calculus", "credits": 3.0 },
+        { "name": "Chemistry for Engineers", "credits": 3.0 },
+        { "name": "Basic Civil and Mechanical Engineering", "credits": 3.0 },
+        { "name": "Programming with C", "credits": 4.0 },
+        { "name": "Communicative English", "credits": 2.0 },
+        { "name": "Chemistry Lab", "credits": 1.0 },
+        { "name": "Communicative English Lab", "credits": 1.0 },
+        { "name": "Programming with C Lab", "credits": 1.5 },
+        { "name": "Health and Wellness, Yoga and Sports", "credits": 0.5 }
+      ],
+  
+      "2": [
+        { "name": "Differential Equations, Transforms and Vector Calculus", "credits": 3.0 },
+        { "name": "Engineering Physics", "credits": 3.0 },
+        { "name": "Programming With Python", "credits": 2.0 },
+        { "name": "Electrical Circuits", "credits": 4.0 },
+        { "name": "Engineering Physics Lab", "credits": 1.0 },
+        { "name": "Programming With Python Lab", "credits": 1.5 },
+        { "name": "Electrical Circuits Lab", "credits": 1.5 },
+        { "name": "Engineering Workshop", "credits": 1.5 },
+        { "name": "Engineering Graphics", "credits": 3.0 },
+        { "name": "NSS / NCC / Community Service", "credits": 0.5 }
+      ],
+  
+      "3": [
+        { "name": "Numerical Methods, Probability and Statistics", "credits": 3.0 },
+        { "name": "Data Structures using Python", "credits": 3.0 },
+        { "name": "Electrical Circuits Analysis", "credits": 3.0 },
+        { "name": "Electronic Devices and Circuits", "credits": 3.0 },
+        { "name": "DC Machines", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-1", "credits": 2.0 },
+        { "name": "Design Thinking and Innovation", "credits": 2.0 },
+        { "name": "Data Structures using Python Lab", "credits": 1.0 },
+        { "name": "DC Machines Lab", "credits": 1.0 }
+      ],
+  
+      "4": [
+        { "name": "Generation and Transmission of Electrical Power", "credits": 3.0 },
+        { "name": "Universal Human Values-II Understanding Harmony", "credits": 2.0 },
+        { "name": "Electronic Circuits Analysis", "credits": 3.0 },
+        { "name": "Electromagnetic Field Theory", "credits": 3.0 },
+        { "name": "Digital Electronics", "credits": 3.0 },
+        { "name": "AC Machines", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-2", "credits": 2.0 },
+        { "name": "Electronics Lab", "credits": 1.0 },
+        { "name": "AC Machines Lab", "credits": 1.0 }
+      ],
+  
+      "5": [
+        { "name": "Control Systems", "credits": 3.0 },
+        { "name": "Synchronous and Special Machines", "credits": 2.0 },
+        { "name": "Professional Elective-I", "credits": 3.0 },
+        { "name": "Professional Elective-II", "credits": 3.0 },
+        { "name": "Open Elective-I", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-3", "credits": 2.0 },
+        { "name": "Summer Internship-1", "credits": 1.0 },
+        { "name": "Tinkering Lab", "credits": 1.0 },
+        { "name": "Control Systems Lab", "credits": 1.0 },
+        { "name": "Synchronous and Special Machines Lab", "credits": 1.0 }
+      ],
+  
+      "6": [
+        { "name": "Linear IC's and Circuits", "credits": 3.0 },
+        { "name": "Microprocessors and Microcontrollers", "credits": 3.0 },
+        { "name": "Power Electronics", "credits": 3.0 },
+        { "name": "Professional Elective-III", "credits": 3.0 },
+        { "name": "Professional Elective-IV", "credits": 3.0 },
+        { "name": "Open Elective-II", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-4", "credits": 2.0 },
+        { "name": "Microprocessors and Microcontrollers Lab", "credits": 1.0 },
+        { "name": "Power Electronics Lab", "credits": 1.0 },
+        { "name": "Electrical Measurements and Instrumentation", "credits": 2.0 }
+      ],
+  
+      "7": [
+        { "name": "Industrial Management", "credits": 3.0 },
+        { "name": "Renewable Energy Resources", "credits": 3.0 },
+        { "name": "Professional Elective-V", "credits": 3.0 },
+        { "name": "Professional Elective-VI (MOOCs)", "credits": 2.0 },
+        { "name": "Open Elective-III (MOOCs)", "credits": 2.0 },
+        { "name": "Power Systems", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-5", "credits": 2.0 },
+        { "name": "Summer Internship-2", "credits": 2.0 },
+        { "name": "Power Systems Lab", "credits": 1.0 },
+        { "name": "Computer Simulation of Electrical Systems Lab", "credits": 1.0 }
+      ],
+  
+      "8": [
+        { "name": "Internship and Project", "credits": 12.0 }
+      ]
+    }
+  }
+  

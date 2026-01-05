@@ -1,0 +1,98 @@
+{
+    "branch": "Chemical Engineering",
+    "regulation": "R24",
+    "semesters": {
+      "1": [
+        { "name": "Matrices and Calculus", "credits": 3.0 },
+        { "name": "Physical Chemistry", "credits": 3.0 },
+        { "name": "Basic Civil and Mechanical Engineering", "credits": 3.0 },
+        { "name": "Programming with C", "credits": 4.0 },
+        { "name": "Communicative English", "credits": 2.0 },
+        { "name": "Engineering Chemistry Lab", "credits": 1.0 },
+        { "name": "Communicative English Lab", "credits": 1.0 },
+        { "name": "Programming with C Lab", "credits": 1.5 },
+        { "name": "Health and Wellness, Yoga and Sports", "credits": 0.5 }
+      ],
+  
+      "2": [
+        { "name": "Differential Equations and Vector Calculus", "credits": 3.0 },
+        { "name": "Physics of Engineering Materials", "credits": 3.0 },
+        { "name": "Basic Electrical and Electronics Engineering", "credits": 3.0 },
+        { "name": "Fluid and Particle Mechanics", "credits": 3.0 },
+        { "name": "Engineering Physics Lab", "credits": 1.0 },
+        { "name": "Basic Electrical and Electronics Engineering Lab", "credits": 1.5 },
+        { "name": "Fluid and Particle Mechanics Lab", "credits": 1.5 },
+        { "name": "Engineering Workshop", "credits": 1.5 },
+        { "name": "Engineering Graphics", "credits": 3.0 },
+        { "name": "NSS / NCC / Community Service", "credits": 0.5 }
+      ],
+  
+      "3": [
+        { "name": "Transforms, Probability and Statistics", "credits": 3.0 },
+        { "name": "Organic Chemistry", "credits": 3.0 },
+        { "name": "Chemical Engineering Thermodynamics-I", "credits": 3.0 },
+        { "name": "Chemical Process Calculations", "credits": 3.0 },
+        { "name": "Mechanical Operations", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-1", "credits": 2.0 },
+        { "name": "Design Thinking and Innovation", "credits": 2.0 },
+        { "name": "Organic Chemistry Lab", "credits": 1.0 },
+        { "name": "Mechanical Operations Lab", "credits": 1.0 }
+      ],
+  
+      "4": [
+        { "name": "Process Economics and Industrial Management", "credits": 2.0 },
+        { "name": "Universal Human Values-II Understanding Harmony", "credits": 2.0 },
+        { "name": "Chemical Engineering Thermodynamics-II", "credits": 3.0 },
+        { "name": "Process Heat Transfer", "credits": 3.0 },
+        { "name": "Chemical Technology", "credits": 3.0 },
+        { "name": "Chemical Reaction Engineering-I", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-2", "credits": 2.0 },
+        { "name": "Process Heat Transfer Lab", "credits": 1.0 },
+        { "name": "Computational Programming Lab", "credits": 2.0 },
+        { "name": "Chemical Technology Lab", "credits": 1.0 }
+      ],
+  
+      "5": [
+        { "name": "Mass Transfer Operations-I", "credits": 3.0 },
+        { "name": "Chemical Reaction Engineering-II", "credits": 3.0 },
+        { "name": "Professional Elective-I", "credits": 3.0 },
+        { "name": "Professional Elective-II", "credits": 3.0 },
+        { "name": "Open Elective-I", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-3", "credits": 2.0 },
+        { "name": "Summer Internship-1", "credits": 1.0 },
+        { "name": "Tinkering Lab", "credits": 1.0 },
+        { "name": "Mass Transfer Operations-I Lab", "credits": 1.0 },
+        { "name": "Chemical Reaction Engineering Lab", "credits": 1.0 }
+      ],
+  
+      "6": [
+        { "name": "Mass Transfer Operations-II", "credits": 3.0 },
+        { "name": "Instrumentation and Process Control", "credits": 3.0 },
+        { "name": "Industrial Pollution Control", "credits": 3.0 },
+        { "name": "Professional Elective-III", "credits": 3.0 },
+        { "name": "Professional Elective-IV", "credits": 3.0 },
+        { "name": "Open Elective-II", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-4", "credits": 2.0 },
+        { "name": "Mass Transfer Operations-II Lab", "credits": 1.0 },
+        { "name": "Instrumentation and Process Control Lab", "credits": 1.0 },
+        { "name": "Industrial Pollution Control Lab", "credits": 1.0 }
+      ],
+  
+      "7": [
+        { "name": "HS Elective", "credits": 3.0 },
+        { "name": "Transport Phenomena", "credits": 3.0 },
+        { "name": "Professional Elective-V", "credits": 3.0 },
+        { "name": "Professional Elective-VI (MOOCs)", "credits": 2.0 },
+        { "name": "Open Elective-III (MOOCs)", "credits": 2.0 },
+        { "name": "Chemical Process and Equipment Design", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-5", "credits": 2.0 },
+        { "name": "Summer Internship-2", "credits": 2.0 },
+        { "name": "Computer Aided Process Equipment Design Lab", "credits": 1.0 }
+      ],
+  
+      "8": [
+        { "name": "Internship and Project", "credits": 12.0 }
+      ]
+    }
+  }
+  

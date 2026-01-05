@@ -1,0 +1,98 @@
+{
+    "branch": "Civil Engineering",
+    "regulation": "R24",
+    "semesters": {
+      "1": [
+        { "name": "Matrices and Calculus", "credits": 3.0 },
+        { "name": "Applied Chemistry", "credits": 3.0 },
+        { "name": "Basic Civil and Mechanical Engineering", "credits": 3.0 },
+        { "name": "Programming with C", "credits": 4.0 },
+        { "name": "Communicative English", "credits": 2.0 },
+        { "name": "Applied Chemistry Lab", "credits": 1.0 },
+        { "name": "Communicative English Lab", "credits": 1.0 },
+        { "name": "Programming with C Lab", "credits": 1.5 },
+        { "name": "Health and Wellness, Yoga and Sports", "credits": 0.5 }
+      ],
+  
+      "2": [
+        { "name": "Differential Equations and Vector Calculus", "credits": 3.0 },
+        { "name": "Physics for Engineers", "credits": 3.0 },
+        { "name": "Basic Electrical and Electronics Engineering", "credits": 3.0 },
+        { "name": "Mechanics for Engineers", "credits": 3.0 },
+        { "name": "Engineering Physics Lab", "credits": 1.0 },
+        { "name": "Basic Electrical and Electronics Engineering Lab", "credits": 1.5 },
+        { "name": "Computer Aided Building Drawing", "credits": 1.5 },
+        { "name": "Engineering Workshop", "credits": 1.5 },
+        { "name": "Engineering Drawing Practice", "credits": 3.0 },
+        { "name": "NSS / NCC / Community Service", "credits": 0.5 }
+      ],
+  
+      "3": [
+        { "name": "Numerical Methods, Probability and Statistics", "credits": 3.0 },
+        { "name": "Engineering Geology and GIS", "credits": 2.0 },
+        { "name": "Water Supply Engineering", "credits": 3.0 },
+        { "name": "Fluid Mechanics", "credits": 3.0 },
+        { "name": "Solid Mechanics-I", "credits": 3.0 },
+        { "name": "Building Materials and Building Construction", "credits": 2.0 },
+        { "name": "Skill Enhancement Course-1", "credits": 2.0 },
+        { "name": "Design Thinking and Innovation", "credits": 2.0 },
+        { "name": "Engineering Geology and GIS Lab", "credits": 1.0 },
+        { "name": "Material Testing Lab", "credits": 1.0 }
+      ],
+  
+      "4": [
+        { "name": "Wastewater Engineering", "credits": 3.0 },
+        { "name": "Universal Human Values-II Understanding Harmony", "credits": 2.0 },
+        { "name": "Hydraulics and Hydraulic Machines", "credits": 3.0 },
+        { "name": "Surveying", "credits": 3.0 },
+        { "name": "Solid Mechanics-II", "credits": 3.0 },
+        { "name": "Concrete Technology", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-2", "credits": 2.0 },
+        { "name": "Fluid Mechanics Lab", "credits": 1.0 },
+        { "name": "Surveying Field Work", "credits": 1.0 }
+      ],
+  
+      "5": [
+        { "name": "Design of Reinforced Concrete Structural Elements", "credits": 3.0 },
+        { "name": "Structural Analysis", "credits": 3.0 },
+        { "name": "Professional Elective-I", "credits": 3.0 },
+        { "name": "Professional Elective-II", "credits": 3.0 },
+        { "name": "Open Elective-I", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-3", "credits": 2.0 },
+        { "name": "Summer Internship-1", "credits": 1.0 },
+        { "name": "Tinkering Lab", "credits": 1.0 },
+        { "name": "Environmental Engineering Lab", "credits": 1.0 },
+        { "name": "Computer Aided Analysis and Design Lab", "credits": 1.0 }
+      ],
+  
+      "6": [
+        { "name": "Design of Steel Structural Elements", "credits": 3.0 },
+        { "name": "Geotechnical Engineering", "credits": 3.0 },
+        { "name": "Hydrology and Irrigation Engineering", "credits": 3.0 },
+        { "name": "Professional Elective-III", "credits": 3.0 },
+        { "name": "Professional Elective-IV", "credits": 3.0 },
+        { "name": "Open Elective-II", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-4", "credits": 2.0 },
+        { "name": "Geotechnical Engineering Lab", "credits": 1.0 },
+        { "name": "Concrete Technology Lab", "credits": 1.0 },
+        { "name": "Computer Applications Lab", "credits": 1.0 }
+      ],
+  
+      "7": [
+        { "name": "Construction Management", "credits": 3.0 },
+        { "name": "Highway Engineering", "credits": 3.0 },
+        { "name": "Professional Elective-V", "credits": 3.0 },
+        { "name": "Professional Elective-VI (MOOCs)", "credits": 2.0 },
+        { "name": "Open Elective-III (MOOCs)", "credits": 2.0 },
+        { "name": "Estimation and Costing", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-5", "credits": 2.0 },
+        { "name": "Summer Internship-2", "credits": 2.0 },
+        { "name": "Transportation Engineering Lab", "credits": 1.0 }
+      ],
+  
+      "8": [
+        { "name": "Internship and Project", "credits": 12.0 }
+      ]
+    }
+  }
+  

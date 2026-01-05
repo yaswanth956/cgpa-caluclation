@@ -1,0 +1,99 @@
+{
+    "branch": "CSE (AI & ML)",
+    "regulation": "R24",
+    "semesters": {
+      "1": [
+        { "name": "Linear Algebra, Calculus and Differential Equations", "credits": 3.0 },
+        { "name": "Chemistry for Engineers", "credits": 3.0 },
+        { "name": "Basic Electrical and Electronics Engineering", "credits": 3.0 },
+        { "name": "Programming for Problem Solving", "credits": 4.0 },
+        { "name": "Chemistry Lab", "credits": 1.0 },
+        { "name": "Basic Electrical and Electronics Engineering Lab", "credits": 1.0 },
+        { "name": "Programming for Problem Solving Lab", "credits": 1.5 },
+        { "name": "Engineering Graphics", "credits": 2.0 },
+        { "name": "Health and Wellness, Yoga and Sports", "credits": 0.5 }
+      ],
+  
+      "2": [
+        { "name": "Integral Calculus and Transforms", "credits": 3.0 },
+        { "name": "Applied Physics", "credits": 3.0 },
+        { "name": "Communicative English", "credits": 2.0 },
+        { "name": "Digital Logic Design", "credits": 3.0 },
+        { "name": "Python Programming", "credits": 2.0 },
+        { "name": "Data Structures and Algorithms", "credits": 3.0 },
+        { "name": "Applied Physics Lab", "credits": 1.0 },
+        { "name": "Communicative English Lab", "credits": 1.0 },
+        { "name": "Python Programming Lab", "credits": 1.0 },
+        { "name": "Data Structures and Algorithms Lab", "credits": 1.5 },
+        { "name": "NSS / NCC / Community Service", "credits": 0.5 }
+      ],
+  
+      "3": [
+        { "name": "Probability, Statistics & Complex Analysis", "credits": 3.0 },
+        { "name": "Universal Human Values-III Understanding Harmony", "credits": 2.0 },
+        { "name": "Discrete Mathematical Structures", "credits": 3.0 },
+        { "name": "Computer Organization", "credits": 3.0 },
+        { "name": "Design and Analysis of Algorithms", "credits": 3.0 },
+        { "name": "Object Oriented Programming", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-1", "credits": 2.0 },
+        { "name": "Design and Analysis of Algorithms Lab", "credits": 1.5 },
+        { "name": "Object Oriented Programming Lab", "credits": 1.5 }
+      ],
+  
+      "4": [
+        { "name": "Computational Statistics", "credits": 3.0 },
+        { "name": "Artificial Intelligence", "credits": 3.0 },
+        { "name": "Database Management System", "credits": 3.0 },
+        { "name": "Operating System", "credits": 3.0 },
+        { "name": "Computer Networks", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-2", "credits": 2.0 },
+        { "name": "Design Thinking and Innovation", "credits": 2.0 },
+        { "name": "Artificial Intelligence Lab", "credits": 1.5 },
+        { "name": "Database Management System Lab", "credits": 1.5 }
+      ],
+  
+      "5": [
+        { "name": "Theory of Computation", "credits": 2.0 },
+        { "name": "Software Engineering", "credits": 3.0 },
+        { "name": "Professional Elective-I", "credits": 3.0 },
+        { "name": "Professional Elective-II", "credits": 3.0 },
+        { "name": "Open Elective-I", "credits": 3.0 },
+        { "name": "Machine Learning", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-3", "credits": 2.0 },
+        { "name": "Summer Internship-1", "credits": 1.0 },
+        { "name": "Professional Elective-I Lab", "credits": 1.0 },
+        { "name": "Machine Learning Lab", "credits": 1.0 }
+      ],
+  
+      "6": [
+        { "name": "Cryptography and Network Security", "credits": 3.0 },
+        { "name": "Deep Learning", "credits": 3.0 },
+        { "name": "Cloud Computing", "credits": 2.0 },
+        { "name": "Professional Elective-III", "credits": 3.0 },
+        { "name": "Professional Elective-IV", "credits": 3.0 },
+        { "name": "Open Elective-II", "credits": 3.0 },
+        { "name": "Skill Enhancement Course-4", "credits": 2.0 },
+        { "name": "Tinkering Lab", "credits": 1.0 },
+        { "name": "Deep Learning Lab", "credits": 1.0 },
+        { "name": "Cryptography and Network Security Lab", "credits": 1.0 }
+      ],
+  
+      "7": [
+        { "name": "Humanities Elective", "credits": 3.0 },
+        { "name": "Natural Language Processing", "credits": 3.0 },
+        { "name": "Professional Elective-V", "credits": 3.0 },
+        { "name": "Professional Elective-VI (MOOCs)", "credits": 2.0 },
+        { "name": "Open Elective-III (MOOCs)", "credits": 2.0 },
+        { "name": "Skill Enhancement Course-5", "credits": 2.0 },
+        { "name": "Summer Internship-2", "credits": 2.0 },
+        { "name": "Natural Language Processing Lab", "credits": 1.0 },
+        { "name": "Professional Elective-V Lab", "credits": 1.0 },
+        { "name": "Term Paper", "credits": 1.0 }
+      ],
+  
+      "8": [
+        { "name": "Internship and Project", "credits": 12.0 }
+      ]
+    }
+  }
+  
